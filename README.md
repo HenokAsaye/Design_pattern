@@ -14,6 +14,7 @@ Creational and structural design pattern examples implemented in Python for lear
 
 - `structural_patterns/adapter` — Adapter
 - `structural_patterns/bridge` — Bridge
+- `structural_patterns/composite` — Composite
 
 ## Run an example
 
