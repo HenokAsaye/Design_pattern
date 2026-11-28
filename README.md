@@ -18,6 +18,7 @@ Creational and structural design pattern examples implemented in Python for lear
 - `structural_patterns/decorator` — Decorator
 - `structural_patterns/facade` — Facade
 - `structural_patterns/flyweight` — Flyweight
+- `structural_patterns/proxy` — Proxy
 
 ## Run an example
 
