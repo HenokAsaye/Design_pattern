@@ -1,6 +1,6 @@
 # Design Patterns in Python
 
-Creational and structural design pattern examples implemented in Python for learning.
+Creational, structural, and behavioural design pattern examples implemented in Python for learning.
 
 ## Creational patterns
 
@@ -19,6 +19,10 @@ Creational and structural design pattern examples implemented in Python for lear
 - `structural_patterns/facade` — Facade
 - `structural_patterns/flyweight` — Flyweight
 - `structural_patterns/proxy` — Proxy
+
+## Behavioural patterns
+
+- `behavioural_patterns/chain_of_responsibility` — Chain of Responsibility
 
 ## Run an example
 
