@@ -1,0 +1,1 @@
+"""Behavioural design pattern examples."""
