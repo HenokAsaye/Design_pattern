@@ -16,6 +16,7 @@ Creational and structural design pattern examples implemented in Python for lear
 - `structural_patterns/bridge` — Bridge
 - `structural_patterns/composite` — Composite
 - `structural_patterns/decorator` — Decorator
+- `structural_patterns/facade` — Facade
 
 ## Run an example
 
