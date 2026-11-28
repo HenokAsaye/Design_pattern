@@ -23,6 +23,7 @@ Creational, structural, and behavioural design pattern examples implemented in P
 ## Behavioural patterns
 
 - `behavioural_patterns/chain_of_responsibility` — Chain of Responsibility
+- `behavioural_patterns/command` — Command
 
 ## Run an example
 
